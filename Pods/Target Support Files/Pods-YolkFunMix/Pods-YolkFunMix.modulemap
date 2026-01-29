@@ -1,0 +1,6 @@
+framework module Pods_YolkFunMix {
+  umbrella header "Pods-YolkFunMix-umbrella.h"
+
+  export *
+  module * { export * }
+}
